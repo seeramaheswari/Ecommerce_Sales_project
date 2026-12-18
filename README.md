@@ -4,7 +4,9 @@
 
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/ea19b5b9-2307-4975-8c44-6b645648989c" />
 
->Firstly `thelook_ecommerce` is not real ecommerce data even though it is synthetically created data but this is similar to the real ecommerce sales data like `Amazon` sales data, `Ajio` sales data and `Myntra` sales data.
+>Firstly `thelook_ecommerce` is not real ecommerce data even though it is synthetically created data but this is similar to the real ecommerce sales data like `Amazon` sales data, `Ajio` sales data and `Myntra` sales data .
+
+>So we look it same as the real ecommerce data takes the steps of analysing process to find business insights.
 
 >Our `thelook_ecommerce` providing its services with a scope of selling 26 different product categories that to with a range of 36 to 2300 products with different brands these services are scaled across 16 countries with a range of 1 to 36 states that sales are spread.
 
@@ -62,7 +64,16 @@ pre_order_events_count(total events count before the current event), pre_order_c
 ## Power BI: Showing Business Insights
 
 ### The Insights We Get From Product Inventory Analysis 
->Mostly every business starts with small same happened with our case also  this `thelook_ecommerce` started with products such as 1 jean, 1leggings , 1 Active, 3 Intimates,1swims,1 pants etc of total 11 items with investement of $277.
 
+><img width="800" height="400" alt="Inventory" src="https://github.com/user-attachments/assets/472af897-c4c6-4433-a5c2-f3a6b4a56f2c" />
 
+>Inventory all about on how many products we are investing and how many are sold good and how much quantity left out by year and month wise.
+
+>Mostly every business starts with small same happened with our case also  this `thelook_ecommerce` started with products such as 1 jean, 1leggings , 1 Active, 3 Intimates,1swims,1 pants etc of total 11 items with investment of $277 in the 2018 year at the end of the year.
+
+>Even it started small it made big move in 2019 by increasing its importing products quantity by 150 times with a amount of $48300 spent on them but only 86% of sales were only sold in that year which equals 1422 items .
+
+> But our concentration should be more on when for that month line chart how imported items & sold items goes like in jan it started 28 imported items & 8 sold items gradually increasing without any breaks reached to 258 imported items & 231 sold items and where at starting two quarters it spent swims, socks, sleep & longue and shorts later started importing more of jeans, intimates ,accessories and active.
+
+>In out Inventory analysis how inventory cost and imported items has increased till 2026 as for products it mostly spent on Intimates, jeans.
 
