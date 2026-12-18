@@ -1,25 +1,58 @@
 # Ecommerce Revenue & Orders Tracking End To End Sales Project
 ## Problem Statement: Tracking The Key Causes To Increase The Risk Rate(Cancelled/Returned )
 
-<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/ea19b5b9-2307-4975-8c44-6b645648989c" />
+<img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/ea19b5b9-2307-4975-8c44-6b645648989c" />
 
 ## Big Query SQL:
 > Big Query public `thelook_ecommerce` public dataset first inspected for null values count and duplicates values in all columns across all 7 tables tables .
 
 >Then created cleaned version of those tables by removing unwanted columns &rows that have no value in our analysis and setting data type format and rounding up the price related columns .
 ```
-Big Query -Distribution Centers table :
+Big Query - `distribution_centers table` :
 Columns: id, name, latitude, longitude,distribution_center_geom
 TrialProject333 - Distribution Centers table
- Columns: Distribution_Center_Id,Distribution_Center_Name,Distribution_Center_Latitude,Distribution_center_Longitude,Distribution_Center_Geom
+Columns: Distribution_Center_Id,Distribution_Center_Name,Distribution_Center_Latitude,Distribution_center_Longitude,Distribution_Center_Geom
 
-Big Query - Products table:
+Big Query - products table:
 Columns: id, cost, category, name, brand, retail_price, department, sku, distribution_center_id
 TrialProject333- Products table
 Columns: Product_Id, Product_Category, Product_Name, Product_Brand, Cost, Retail_Price, Product_Department,
 Distribution_Center_Id, Distribution_Center_Name
-```
 
+Big Query - inventory_items
+Columns - id, product_id, created_at, sold_at, cost, product_category, product_name, product_brand, product_retail_price, product_department, product_sku,
+product_distribution_center_id
+TrialProject333- inventory_items
+Columns: Inventory_Id, Product_Id, Product_Category, Product_Name, Product_Brand, Created_at, Sold_at, Cost, Retail_Price, Product_Department, Distribution_Center_Id
+TrialProject333- inventory_items1(To filter Null Product_Name values & Null Product_Brand values
+Columns: Inventory_Id, Product_Id, Product_Category, Product_Name, Product_Brand, Created_at, Sold_at, Cost, Retail_Price, Product_Department, Distribution_Center_Id
+
+Big Query- orders
+Columns- order_id, user_id, status, gender, created_at, returned_at, shipped_at, delivered_at, num_of_item
+TrialProject333- orders
+Columns- Order_Id, User_Id, Status, Gender, Created_at, Shipped_at, Delivered_at, Returned_at, Num_of_Item
+
+Big Query- order_items
+Columns- id, order_id, user_id, product_id, inventory_item_id, status, created_at, shipped_at, delivered_at, returned_at, sale_price
+TrialProject333- order_items
+Columns- Id, Order_Id, User_Id, Product_Id, Inventory_Id, Status, Created_at, Shipped_at, Delivered_at, Returned_at, Sale_Price
+
+Big Query- users
+Columns- id, first_name, last_name, email, age, gender, state, street_address, postal_code, city, country, latitude, longitude, traffic_source, created_at, user_geom
+TrialProject333- users
+Columns- Id, User_created_at, Full_Name, Email, Gender, Age, Country, State, User_Latitude, User_Longitude, User_Traffic_Source
+
+Big Query- events
+Columns- id, user_id, sequence_number, session_id, created_at, ip_address, city, state, postal_code, browser, traffic_source, uri, event_type
+TrialProject333- events
+Columns- Id, User_id, Sequence_Number, Session_Id, Event_Created_at, State, Browser, Event_Traffic_Source, Event_Type
+```
+> And also created another table named it as  `ml_risk_features` to track the expected revenue with registered order items count to the actual generated revenue with order items count that have status ='Completed' and lost revenue due to cancelled and returned orders so to take actions not repeat the same we created this table to train the model to find the main causes that leading to increase risk rate
+```
+TrialProject333- ml_risk_features
+Columns- order_item_id, order_id, status, is_risk, sale_price, cost, retail_price, gross_margin(using sale_price& cost columns), discount_pct, order_quantity, order_day_of_week, shipping_time(using shipped_at & Created_at columns from order_items table) , delivering_time(using delivered_at & shipped_at columns from order_items) , product_category, product_department, shelf_age_days(using created_at from orders_items table & created_at from inventory_items table) negative_shelf_flag(when created_at from order_items table is less than created_at inventory_items table), distribution_center, country, is_domestic_order, user_age, user_gender, user_traffic_source, delivery_distance_km, customer_tenure_days(using  difference of current order created to the first day user registered day), is_negative_tenure_flag(when  difference of current order created to the first day user registered day is negative), prior_risk_rate,
+pre_order_events_count(total events count before the current event), pre_order_cart_adds(total cart events count before the curent event),primary_browser
+``` 
 
 
 
