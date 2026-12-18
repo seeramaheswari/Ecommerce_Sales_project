@@ -4,6 +4,10 @@
 
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/ea19b5b9-2307-4975-8c44-6b645648989c" />
 
+>Firstly `thelook_ecommerce` is not real ecommerce data even though it is synthetically created data but this is similar to the real ecommerce sales data like `Amazon` sales data, `Ajio` sales data and `Myntra` sales data.
+
+>Our `thelook_ecommerce` providing its services with a scope of selling 26 different product categories that to with a range of 36 to 2300 products with different brands these services are scaled across 16 countries with a range of 1 to 36 states that sales are spread.
+
 ## Big Query SQL: Cleaning And Inspection
 
 > Big Query public `thelook_ecommerce` public dataset first inspected for null values count and duplicates values in all columns across all 7 tables tables .
@@ -55,11 +59,9 @@ TrialProject333- ml_risk_features
 Columns- order_item_id, order_id, status, is_risk, sale_price, cost, retail_price, gross_margin(using sale_price& cost columns), discount_pct, order_quantity, order_day_of_week, shipping_time(using shipped_at & Created_at columns from order_items table) , delivering_time(using delivered_at & shipped_at columns from order_items) , product_category, product_department, shelf_age_days(using created_at from orders_items table & created_at from inventory_items table) negative_shelf_flag(when created_at from order_items table is less than created_at inventory_items table), distribution_center, country, is_domestic_order, user_age, user_gender, user_traffic_source, delivery_distance_km, customer_tenure_days(using  difference of current order created to the first day user registered day), is_negative_tenure_flag(when  difference of current order created to the first day user registered day is negative), prior_risk_rate,
 pre_order_events_count(total events count before the current event), pre_order_cart_adds(total cart events count before the curent event),primary_browser
 ```
-##Power Bi: Showing Business Insights
+## Power BI: Showing Business Insights
 
->Firstly `thelook_ecommerce` is not real ecommerce data even though it is synthetically created data but this is similar to the real ecommerce sales data like `Amazon` sales data, `Ajio` sales data and `Myntra` sales data.
-
->Our `thelook_ecommerce` providing its services with a scope of selling 26 different product categories that to with a range of 36 to 2300 products with different brands these services are scaled across 16 countries with a range of 1 to 36 states that sales are spread.
+>Mostly every business starts with small same happened with our case also  this `thelook_ecommerce` started with products such as 1 jean, 1leggings , 1 Active, 3 Intimates,1swims,1 pants etc of total 11 items with investement of $277.
 
 
 
