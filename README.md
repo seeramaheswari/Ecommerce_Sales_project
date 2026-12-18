@@ -61,6 +61,7 @@ pre_order_events_count(total events count before the current event), pre_order_c
 ```
 ## Power BI: Showing Business Insights
 
+### The Insights We Get From Product Inventory Analysis 
 >Mostly every business starts with small same happened with our case also  this `thelook_ecommerce` started with products such as 1 jean, 1leggings , 1 Active, 3 Intimates,1swims,1 pants etc of total 11 items with investement of $277.
 
 
