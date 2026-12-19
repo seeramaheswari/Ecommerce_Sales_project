@@ -87,7 +87,9 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 > dashboard page depicts the information from which countries the we are getting customers and through which traffic source they are connecting to us and what are most frequently purchasing products by most of users and how sales went throughout the recorded time period.
 
->From the dashboard page view ,firstly we focus on average order values with addition of total revenue generated & total sales items quantity as it reveals more information are we getting high purchasing sales or low purchasing sales for example in 2018 it started with average order value of 60$ with 594 order quantity & 36k revenue we can consider 
+>From the dashboard page view ,firstly we focus on average order value with addition of total revenue generated & total sold quantity as it reveals more information about is that which price items are sold  for example in 2018 it started with average order value of 60$ with 594 order quantity & 36k revenue we can consider mid price valued items sold out in that year and for remaining years it had very small changes by rise /drop the value in the order value.
+
+>
 
 
 
