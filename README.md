@@ -81,5 +81,11 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 >Finally the last recorded year that is in 2026 the imported quantity increased by 20k from its previous year reached nearly 105000 imported quantity for that it costs $30lakhs and its sold quantity potential reached to 66% that equals nearly 69000.
 
+### The Insights We Get From Product Ecommerce Dashboard 
+
+<img width="800" height="400" alt="Ecommerce Dashboard" src="https://github.com/user-attachments/assets/63c922cf-3910-4eef-8852-ce74b39168a1" />
+
+>
+
 
 
