@@ -67,27 +67,26 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 >Inventory all about on how many products we are investing and how many are sold good and how much quantity left out by year and month wise.
 
->Mostly every business starts with small same happened in our case also `thelook_ecommerce` started with products such as 1 jean, 1leggings , 1 Active, 3 Intimates,1swims,1 pants etc of total 11 items with investment of $277 in the 2018 year at the end of the year.
+>2018–2019 (Seed to Scale): thelook_ecommerce started in 2018 with 11 items (1 jean, 1 leggings, 1 Active, 3 Intimates, 1 swims, 1 pants) for $277, then scaled in 2019 by increasing imports 150x ($48,300 across 26 categories), with 86% sold (1,422 items).
 
->Even it started small it made big move in 2019 by increasing its importing products quantity by 150 times with a amount of $48300 spent on 26 different categories but only 86% of sales were only sold in that year which equals 1422 items .
+>2020 (Import Spike & Imbalance): Imports jumped 30x over 2019 to nearly 50k units ($14 lakhs), while sales stayed under 5k—averaging ~3–4k imported vs. ~300–500 sold per month.
 
->We find very abnormal behaviour in 2020 of total imported quantity to the total sold quantity as its imported quantity increased 30 times more than its previous year which equals nearly 50k that is $14 lakhs are spend on items but sold items not even reached 5k and by month wise behaviour it maintains around 3 to 4k imported quantity and for sold quantity around 300 to 500 quantity.
+>2021–2025 (Steady Growth, Persistent Backlog): Imports grew 5–8k/year (+$2 lakhs/year, then +$4 lakhs in 2025) with minimal monthly shifts; sales doubled in 2021 and rose 5–10%/year to 46% (39k items).
 
->After that every year the imported quantity got increased by 5 to 8k till 2025 with a investment increase of $2 lakh but in 2025 its investment cost increased $4 lakhs and sold quantity got doubled in 2021 as compared to its previous year and increased to 5 to 10% of every year then reached to 46% of sales that equals 39k when it comes to month wise there is no significant changes till 2025.
-
->Finally the last recorded year that is in 2026 the imported quantity increased by 20k from its previous year reached nearly 105000 imported quantity for that it costs $30lakhs and its sold quantity potential reached to 66% that equals nearly 69000.
+>2026 (Peak Volume & Sell-Through): Imports rose 20k to nearly 105,000 units ($30 lakhs), while sold volume reached 66% (~69,000 items), leaving ~36,000 units unsold.
 
 ### The Insights We Get From Product Ecommerce Dashboard 
 
 <img width="800" height="400" alt="Ecommerce Dashboard" src="https://github.com/user-attachments/assets/63c922cf-3910-4eef-8852-ce74b39168a1" />
 
-> dashboard page depicts the information from which countries the we are getting customers and through which traffic source they are connecting to us and what are most frequently purchasing products by most of users and how sales went throughout the recorded time period.
+> Executive Dashboard Scope: Consolidates customer geography, traffic acquisition channels, top-purchased categories/SKUs, and revenue trends over the reporting period to monitor demand and channel efficiency.
 
->From the dashboard page view ,firstly with average order value as it reveals more information about like is that which price range items are sold  for example in 2018 it started with average order value of 60$ with 594 order quantity & 36k revenue we can consider mid price valued items sold out in that year and for remaining years it had very small changes by rise /drop the value in the order value.
+>AOV & Price-Mix Signal: Uses Average Order Value (AOV) as a proxy for basket pricing—anchored at $60 in 2018 (594 orders, $36K revenue, indicating a mid-tier mix) with only minor fluctuations across subsequent periods.
 
+**Regioanl Analysis**
 >In regional analysis, shows us from which countries we get high sales and revenue in our data case the countries such as China, United States, Brasil, South Korea plays good role as more sales and revenue generated from these countries compared to other.
 
-> 33% of sales which equals 15K orders and nearly 40% of revenue which nearly equals 2M amount are from china over the given time period but first it started with 109 got rise of 300 sales increase till 2022 then it started its sales rise 500 to 700 sales till 2025 and last it rises its sales by 2400 orders in 2026 .
+> 33% of sales which equals 15K orders and nearly 40% of revenue which nearly equals 2M amount are from china over the given time period but first it started with 109 orders count which generated 14k revenue  got rise of 300 sales increase from next year  till 2022 in the same way the revenue also tripled and doubled in the next years then sales rise started 500 to 700 sales till 2025 and last it rises its sales by 2400 orders in 2026.
 
 
 
