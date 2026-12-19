@@ -85,7 +85,31 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 <img width="800" height="400" alt="Ecommerce Dashboard" src="https://github.com/user-attachments/assets/63c922cf-3910-4eef-8852-ce74b39168a1" />
 
->
+> dashboard page depicts the information from which countries the we are getting customers and through which traffic source they are connecting to us and what are most frequently purchasing products by most of users and how sales went throughout the recorded time period.
+
+>From the dashboard page view ,firstly we focus on average order values with addition of total revenue generated & total sales items quantity as it reveals more information are we getting high purchasing sales or low purchasing sales for example in 2018 it started with average order value of 60$ with 594 order quantity & 36k revenue we can consider 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
