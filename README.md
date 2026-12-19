@@ -73,7 +73,13 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 >Even it started small it made big move in 2019 by increasing its importing products quantity by 150 times with a amount of $48300 spent on them but only 86% of sales were only sold in that year which equals 1422 items .
 
-> But our concentration should be more on when we invested most for that month line chart how imported items & sold items goes like in jan it started 28 imported items & 8 sold items gradually increasing without any breaks reached to 258 imported items & 231 sold items and where at starting two quarters it spent swims, socks, sleep & longue and shorts later started importing more of jeans, intimates ,accessories and active.
+> But our concentration should be more on when we invested most for that month line chart shows us how imported items & sold items goes like in jan it started 28 imported items & 8 sold items gradually increasing without any breaks reached to 258 imported items & 231 sold items and where at starting two quarters it spent swims, socks, sleep & longue and shorts later started importing more of jeans, intimates ,accessories and active.
 
->In out Inventory analysis how inventory cost and imported items has increased till 2026 as for products it mostly spent on Intimates, jeans.
+>we find very abnormal behaviour in 2020 of total imported quantity to the total sold quantity as its imported quantity increased 30 times of its previous year which equals nearly 50k that is $14 lakhs are spend on items but sold items not even reached 5k and by month wise behaviour it maintains around 3 to 4k imported quantity so it line goes flat with slightest changes in the imported quantity and for sold quantity around 300 to 500 quantity.
+
+>After that every year the imported quantity got increased by 5 to 8k till 2025 with a investment change of $2 lakh but in 2025 its investment cost increased $4 lakhs and sold quantity got doubled in 2021 as compared to its previous year and increased to 5 to 10% of every year then reached to 46% of sales that equals 39k when it comes to month wise there is no significant changes till 2025.
+
+>Finally the last recorded year that is in 2026 the imported quantity increased by 20k from its previous year reached nearly 105000 imported quantity for that it costs $30lakhs and its sold quantity potential reached to 66% that equals nearly 69000.
+
+
 
