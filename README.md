@@ -109,6 +109,8 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 >Frequent orders & high mode count categories :out of 26 product categories 8 to 10 product such as Intimates, Jeans , Tops & Tees, Fashion Hoodies ,swims  and shorts.
 
+>Intimates (with 3k frequent orders & with 6k mode items) with its sales count in 2019 with
+
 
 
 
