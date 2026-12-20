@@ -4,15 +4,13 @@
 
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/ea19b5b9-2307-4975-8c44-6b645648989c" />
 
->Firstly `thelook_ecommerce` is not real ecommerce data that means it is synthetically generated but we take same analysing steps as similar to the real ecommerce sales data analysis works like `Amazon` sales data, `Ajio` sales data and `Myntra` sales data .
+>Synthetic data, real workflow: thelook_ecommerce is synthetically generated, but it follows the same sales analysis steps used for real marketplaces like Amazon, Ajio, and Myntra.
 
-> `thelook_ecommerce` providing its services with a scope of selling 26 different product categories that to with a range of 36 to 2300 products with different brands these services are scaled across 16 countries with a range of 1 to 36 states that sales are spread.
+>Catalog and geographic scale: It covers 26 product categories (36–2,300 products per category across multiple brands) and 16 countries (1–36 states per country)
 
 ## Big Query Cloud: Completed Data Inspection & Data Cleaning Using sql
 
-> Big Query public `thelook_ecommerce` public dataset first inspected for null values count and duplicates values in all columns across all 7 tables tables .
-
->Then created cleaned version of those tables by removing unwanted columns &rows that have no value in our analysis and setting data type format and rounding up the price related columns .
+>
 ```
 Big Query - distribution_centers table :
 Columns: id, name, latitude, longitude,distribution_center_geom
@@ -53,7 +51,12 @@ Columns- id, user_id, sequence_number, session_id, created_at, ip_address, city,
 TrialProject333- events
 Columns- Id, User_id, Sequence_Number, Session_Id, Event_Created_at, State, Browser, Event_Traffic_Source, Event_Type
 ```
-> And also created another table named it as  `ml_risk_features` to track the expected revenue with registered order items count to the actual generated revenue with order items count that have status ='Completed' and lost revenue due to cancelled and returned orders so to take actions not repeat the same we created this table to train the model to find the main causes that leading to increase risk rate
+>Data audit: Audited all columns across all 7 thelook_ecommerce tables in BigQuery for null counts and duplicates.
+
+>Cleaned tables: Dropped unneeded columns and empty rows, standardized data types, and rounded price fields.
+
+>Risk feature table (ml_risk_features): Built a modeling table comparing expected vs. completed revenue and item counts—and quantifying cancellation/return losses—to identify key drivers of risk.
+
 ```
 TrialProject333- ml_risk_features
 Columns- order_item_id, order_id, status, is_risk, sale_price, cost, retail_price, gross_margin(using sale_price& cost columns), discount_pct, order_quantity, order_day_of_week, shipping_time(using shipped_at & Created_at columns from order_items table) , delivering_time(using delivered_at & shipped_at columns from order_items) , product_category, product_department, shelf_age_days(using created_at from orders_items table & created_at from inventory_items table) negative_shelf_flag(when created_at from order_items table is less than created_at inventory_items table), distribution_center, country, is_domestic_order, user_age, user_gender, user_traffic_source, delivery_distance_km, customer_tenure_days(using  difference of current order created to the first day user registered day), is_negative_tenure_flag(when  difference of current order created to the first day user registered day is negative), prior_risk_rate,
@@ -84,9 +87,18 @@ pre_order_events_count(total events count before the current event), pre_order_c
 >AOV & Price-Mix Signal: Uses Average Order Value (AOV) as a proxy for basket pricing—anchored at $60 in 2018 (594 orders, $36K revenue, indicating a mid-tier mix) with only minor fluctuations across subsequent periods.
 
 **Regioanl Analysis**
->In regional analysis, shows us from which countries we get high sales and revenue in our data case the countries such as China, United States, Brasil, South Korea plays good role as more sales and revenue generated from these countries compared to other.
 
-> 33% of sales which equals 15K orders and nearly 40% of revenue which nearly equals 2M amount are from china over the given time period but first it started with 109 orders count which generated 14k revenue  got rise of 300 sales increase from next year  till 2022 in the same way the revenue also tripled and doubled in the next years then sales rise started 500 to 700 sales till 2025 and last it rises its sales by 2400 orders in 2026.
+>Extreme revenue concentration: Out of 16 countries, just 3 markets—China, the United States, and Brazil—drive roughly 70% of total orders and 75% of total revenue.
+
+>China leads the market: Generates 33% of orders (15K) and nearly 40% of revenue (~$2M), scaling steadily from 109 orders ($14K) to a surge of 2,400 orders ($300K) in 2026.
+
+>US & Brazil anchor growth: The US contributes 22% of orders (10K) and ~20% of revenue (~$1M), while Brazil adds 15% of orders (7K) and ~15% of revenue ($720K)—both accelerating sharply through 2026.
+
+>Long tail of smaller markets: 5–6 mid-tier countries deliver noticeable volume (500–2,400 orders; $65K–$267K revenue), while the remaining markets generate negligible sales (1–104 orders; $8K–$12K revenue).
+
+**Trend Analysis**
+
+>
 
 
 
