@@ -98,9 +98,13 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 **Trend Analysis**
 
->
+>Strong Launch & Early Acceleration (2019–2021): After launching in 2019 with 340 orders (594 items, $36K revenue), growth surged in 2020 (+71% orders to 1.2K, +70% users, +280% revenue to $137K) and remained strong in 2021 (+43% growth in both users and orders, reaching 2.1K orders, 4K items, and $233K revenue).
 
+>Steady Multi-Year Scaling (2022–2025): Momentum stabilized into a consistent upward trajectory, climbing from 3.2K orders ($360K revenue, 6K items) in 2022 to 4.5K orders ($500K revenue) in 2023, and reaching 9.5K orders ($1.1M revenue) by 2025—adding roughly 2K–3K orders and 4K–5K items annually.
 
+>2026 Peak & Sharp Year-End Drop: The final recorded year achieved 43% user growth (11K customers) and 45% order growth (17K orders, 33K items, ~$2M revenue), highlighted by an extreme November peak (3,379 orders) followed by a steep December decline (134 orders, ~$300K revenue drop).
+
+>No Actionable Seasonality (Key Caveat): Monthly highs and lows vary randomly across years—such as the July 2019 spike (2× prior orders, 8× revenue), February 2022 dip ($8K revenue drop), and late-2026 swing. Because these patterns do not repeat, they shouldn't drive real-world seasonal decisions, which reflects the synthetic nature of the thelook_ecommerce dataset.
 
 
 
