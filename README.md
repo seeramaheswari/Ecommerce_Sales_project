@@ -10,7 +10,6 @@
 
 ## Big Query Cloud: Completed Data Inspection & Data Cleaning Using sql
 
->
 ```
 Big Query - distribution_centers table :
 Columns: id, name, latitude, longitude,distribution_center_geom
@@ -106,6 +105,9 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 >No Actionable Seasonality (Key Caveat): Monthly highs and lows vary randomly across years—such as the July 2019 spike (2× prior orders, 8× revenue), February 2022 dip ($8K revenue drop), and late-2026 swing. Because these patterns do not repeat, they shouldn't drive real-world seasonal decisions, which reflects the synthetic nature of the thelook_ecommerce dataset.
 
+**Product Revenue & Profit Analysis**
+
+>Frequent orders & high mode count categories :out of 26 product categories 8 to 10 product such as Intimates, Jeans , Tops & Tees, Fashion Hoodies ,swims  and shorts.
 
 
 
