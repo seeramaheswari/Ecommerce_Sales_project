@@ -117,21 +117,15 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 **User & User Activity Analysis**
 
-> regardless of registered users count only 51 to 56 % of users are only purchasing from every country.
+> Consistent Conversion Gap Across Markets: Only 51%–56% of registered users convert to buyers in every country. China (34K registered / 23K buyers), the US (23K / 15K), and Brazil (15K / 10K) lead overall volume, while secondary markets (South Korea, France, UK, Germany, Japan, and Spain) each hold 4K–5K registered users with 3K–4K buyers.
 
->Potential countries such as China(with 34k registered users & 23K purchased users), United States(with 23k registered users & 15K purchased users), Brasil(with 15k registered users & 10K purchased users) andRemaining countries such as South Korea, France, United Kingdom, Germany,japan and spain with 4 to 5k potential users and 3 to 4k purchased users.
+>Even Demographics & Steady Acquisition: The user base spans ages 12 to 70 with nearly uniform distribution across age groups. While annual registrations remain flat (~1,200/year), purchasing users grow steadily—starting at 703, surging to 1,400 (228% growth), tapering from 81% to 38% in 2025 (17,762 buyers), and rebounding to 64% growth (2,900 new buyers).
 
-> Users mostly used traffic source is `search` for their events such as product selection, department , landing home page,adding items to cart and purchasing  and remaining other such as organic,facebook,email  and display are leastly used with same conversion rate(66%).
+>Traffic Source Volume vs. Efficiency: Search drives the core shopping funnel (home, department, product selection, cart, and purchase), while Organic, Facebook, Email, and Display show lower usage yet maintain a strong 66% conversion rate. Although every traffic source shares an 18% single-session bounce rate, total event volume varies sharply—led by Email (300K) and AdWords (200K), followed by YouTube & Facebook (~69K) and Organic (34K).
 
->`thelook_ecommerce`  users starts from age 12 to age 70  that means kid to senior citizens with almost same user count.
+>Browser Engagement Disparity: All browsers record an identical 27% single-session rate, but user engagement volume differs significantly: Chrome dominates with 340K events, Safari and Firefox each exceed 130K, and IE/Other trail at 34K.
 
->Through all years 1200 users are registering but the good thing is purchased users count increases every year at starting 703 purchased users then users increased 1400 (228% growth) from then users growth reduced to 81 % with continous decrease to 38% in 2025 with 17762 purchased users then again it picked up growth with 64% (2900 purchased users).
-
->All browsers have same 27% single session rate but the no of events user completed using these browsers varies such s for chrome with 3.4lakh user events  ,safari and firefox are with more than 1.3 lakh user events and other and IE with34k user events so make difference even there have same  single session rate.
-
->Our preferrable time to check through the website  around the timings such as mid night, morning, noon and evening and least preferrable time is 7pm to 11pm.
-
->All Traffic Sources have same 18% single session bounce rate but the no of events the user completed using these traffic source varies such as for Email with 3.lakh events ,Adwords with 2lakh events  and you tube and Face book with nearly 69k events and lastly organic with 34k events
+>Optimal Engagement Windows: Website activity peaks during midnight, morning, noon, and evening, while 7 PM–11 PM shows the lowest engagement—making it the least effective window for promotions or reminders.
 
 **Final Decisions With Over All Information**
 
