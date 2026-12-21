@@ -107,14 +107,37 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 **Product Revenue & Profit Analysis**
 
->Frequent orders & high mode count categories :out of 26 product categories 8 to 10 product such as Intimates, Jeans , Tops & Tees, Fashion Hoodies ,swims  and shorts.
+>Core Profit Engines: Intimates (249k, 69%), Tops & Tees (212k, 62%), Accessories (204k, 72%), Shorts (190k, 61%), Fashion Hoodies & Sweatshirts (170k, 53%), and Swim (148k, 50%) do the heavy lifting—combining high profit and strong margins (50%–72%) around the ~6k mode band.
 
->Intimates (with 3k frequent orders & with 6k mode items) with its sales count in 2019 with
+>Volume Trap (Jeans): Jeans brings in strong top-line scale (~357k implied revenue) but only 50k profit (14% margin)—almost the same revenue scale as Intimates (~361k implied revenue) with roughly one-fifth the profit.
 
+>High-Margin Niches: Leggings (65k, 76%) and Skirts (39k, 66%) keep margins very high on smaller volume (~86k and ~59k implied revenue), making them clean add-on or bundle plays without needing 6k mode scale.
 
+>Margin Drags & Losses: Suits (-6k, -20% margin, ~30k loss scale) and Suit & Sport Coats (24k, 17% margin, ~141k implied revenue) sit alongside Jeans (14%) as the main profit leaks; when yearly orders climb (20 to 1k–1.2k in 2026) while monthly margins swing, discounting, returns, shipping, or supplier costs are usually the reason.
 
+**User & User Activity Analysis**
 
+> regardless of registered users count only 51 to 56 % of users are only purchasing from every country.
 
+>Potential countries such as China(with 34k registered users & 23K purchased users), United States(with 23k registered users & 15K purchased users), Brasil(with 15k registered users & 10K purchased users) andRemaining countries such as South Korea, France, United Kingdom, Germany,japan and spain with 4 to 5k potential users and 3 to 4k purchased users.
+
+> Users mostly used traffic source is `search` for their events such as product selection, department , landing home page,adding items to cart and purchasing  and remaining other such as organic,facebook,email  and display are leastly used with same conversion rate(66%).
+
+>`thelook_ecommerce`  users starts from age 12 to age 70  that means kid to senior citizens with almost same user count.
+
+>Through all years 1200 users are registering but the good thing is purchased users count increases every year at starting 703 purchased users then users increased 1400 (228% growth) from then users growth reduced to 81 % with continous decrease to 38% in 2025 with 17762 purchased users then again it picked up growth with 64% (2900 purchased users).
+
+>All browsers have same 27% single session rate but the no of events user completed using these browsers varies such s for chrome with 3.4lakh user events  ,safari and firefox are with more than 1.3 lakh user events and other and IE with34k user events so make difference even there have same  single session rate.
+
+>Our preferrable time to check through the website  around the timings such as mid night, morning, noon and evening and least preferrable time is 7pm to 11pm.
+
+>All Traffic Sources have same 18% single session bounce rate but the no of events the user completed using these traffic source varies such as for Email with 3.lakh events ,Adwords with 2lakh events  and you tube and Face book with nearly 69k events and lastly organic with 34k events
+
+**Final Decisions With Over All Information**
+
+>Focus on high potential countries such as China, United States and Brasil to convert half purchased users to full purchased users and other mid range potential countries such as South Korea by running campaigns.
+
+>Reminding The users to buy their cart items at their most viewed timings and advertising
 
 
 
