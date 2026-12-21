@@ -135,9 +135,13 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 **Final Decisions With Over All Information**
 
->Focus on high potential countries such as China, United States and Brasil to convert half purchased users to full purchased users and other mid range potential countries such as South Korea by running campaigns.
+>Drive Conversion & Retention Across Regions: Convert the remaining 50% of registered non-purchasing users in each country by retargeting them with ads for the latest products across their original traffic sources and browsers. This maximizes the return on already-acquired users.
 
->Reminding The users to buy their cart items at their most viewed timings and advertising
+>Test New Acquisition Potential: Simultaneously launch targeted campaigns to acquire new users and evaluate whether each market has further growth potential before scaling spend.
+
+>Automate Peak-Time Cart Recovery: Trigger personalized app and web notifications (e.g., "Your favorite items are waiting to reach you!") during users' peak browsing hours to remind them of abandoned cart items and related viewed products, directly lifting checkout rates.
+
+>Reallocate Budget by Profit Margin: Continue investing in high-demand, high-margin categories (Intimates, Tops & Tees, Swimwear, Shorts), increase spend on growth opportunities (Skirts, Leggings, Socks & Hosiery), scale back low-margin items (Jeans), and halt investment in negative-margin categories (Suits) to protect overall profitability.
 
 
 
