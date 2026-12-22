@@ -127,6 +127,26 @@ pre_order_events_count(total events count before the current event), pre_order_c
 
 >Optimal Engagement Windows: Website activity peaks during midnight, morning, noon, and evening, while 7 PM–11 PM shows the lowest engagement—making it the least effective window for promotions or reminders.
 
+## Python: Track Key Causes To Increase Risk rate
+
+### Complete Process To Track Key causes To Increase Risk Rate
+
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/db7f07a2-aca1-4dfe-8f2b-e704413059f1" />
+
+**Revenue Summary**
+
+>The expected 100% revenue  with total completed, Cancelled and Returned orders is $5,366190 amount but the actual revenue generated is $2,68,7758( 50.1% of total) and lost revenue by cancelled and returned orders is $2,678,431 (49.9% of total).
+
+>The gained profits with completed orders is $1,395,282 and lost remaining half profit amount  by cancelled and returned orders is $1,388,390.
+
+**Risk Rate By Price range & Delivery distance**
+
+>High-Value Apparel Risk ($150–$300): Jeans (46% risk rate) and Outerwear & Coats (48% risk rate) drive the highest revenue losses at $2.6 lakh and $2.0 lakh, respectively.
+
+>Mid- & Low-Tier Category Risk: Swim ($25–$75), Fashion Hoodies & Sweatshirts ($25–$75), and mid-range Outerwear & Coats ($75–$150) each carry a 50% risk rate, resulting in $1.9 lakh in lost revenue per category.
+
+>Long-Distance Delivery Impact: Orders within the 5,000–15,000 distance range (5k–10k and 10k–15k combined) account for 6.8k items at nearly a 50% risk rate, causing $2.0 lakh in revenue loss
+
 **Final Decisions With Over All Information**
 
 >Drive Conversion & Retention Across Regions: Convert the remaining 50% of registered non-purchasing users in each country by retargeting them with ads for the latest products across their original traffic sources and browsers. This maximizes the return on already-acquired users.
@@ -136,6 +156,8 @@ pre_order_events_count(total events count before the current event), pre_order_c
 >Automate Peak-Time Cart Recovery: Trigger personalized app and web notifications (e.g., "Your favorite items are waiting to reach you!") during users' peak browsing hours to remind them of abandoned cart items and related viewed products, directly lifting checkout rates.
 
 >Reallocate Budget by Profit Margin: Continue investing in high-demand, high-margin categories (Intimates, Tops & Tees, Swimwear, Shorts), increase spend on growth opportunities (Skirts, Leggings, Socks & Hosiery), scale back low-margin items (Jeans), and halt investment in negative-margin categories (Suits) to protect overall profitability.
+
+>Targeted Pricing & Logistics Optimization: Because high-priced items ($150–$300) show elevated cancellation and return rates, introduce targeted discounts to improve conversion and retention. Additionally, while longer shipping distances naturally increase delivery times, the high concentration of at-risk orders (6.8k items) in the 5k–15k range highlights a critical need to optimize long-distance fulfillment and logistics to secure 100% of potential revenue and sales.
 
 
 
